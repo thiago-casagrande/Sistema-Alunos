@@ -4,17 +4,17 @@ Projeto desenvolvido em JavaScript utilizando Node.js para praticar lógica de p
 
 ## Funcionalidades
 
-- ✅ Cadastrar aluno
-- ✅ Listar alunos
-- ✅ Buscar aluno
-- ✅ Editar aluno
-- ✅ Remover aluno
-- ✅ Mostrar aprovados
-- ✅ Mostrar reprovados
-- ✅ Média da turma
-- ✅ Ranking dos alunos
-- ✅ Ordenar alunos por nome
-- 🚧 Salvamento em JSON (em desenvolvimento)
+- Cadastrar aluno
+- Listar alunos
+- Buscar aluno
+- Editar aluno
+- Remover aluno
+- Mostrar aprovados
+- Mostrar reprovados
+- Média da turma
+- Ranking dos alunos
+- Ordenar alunos por nome
+- Salvamento em JSON
 
 ## Tecnologias
 
